@@ -5,6 +5,7 @@
 * [Emvicify Core](https://github.com/lcnvdl/emvicify)
 * [Emvicify Samples](https://github.com/lcnvdl/emvicify-samples)
 
-###Integrations
+### Integrations
 [[Plugins]]
+
 
