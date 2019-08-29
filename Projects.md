@@ -5,10 +5,6 @@
 * [Emvicify Core](https://github.com/lcnvdl/emvicify)
 * [Emvicify Samples](https://github.com/lcnvdl/emvicify-samples)
 
-### Official integrations
-* [Socket.io](https://github.com/lcnvdl/emvicify-socket.io)
-* [Mongoose](https://github.com/lcnvdl/emvicify-mongoose)
-* [OData](https://github.com/lcnvdl/emvicify-odata)
+###Integrations
+[[Plugins]]
 
-## Third-party Projects
-![Null](https://media.giphy.com/media/8756ivWrhKmmMkThAZ/giphy.gif)
