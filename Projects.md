@@ -6,6 +6,6 @@
 * [Emvicify Samples](https://github.com/lcnvdl/emvicify-samples)
 
 ### Integrations
-[[Plugins]]
+* [[Plugins]]
 
 
