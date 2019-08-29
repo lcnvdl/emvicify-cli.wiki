@@ -24,6 +24,10 @@ mfy [commands]
 
 * **add:middleware** _[options]_ _name_ - Adds a new middleware
   * **am** - _(alias)_
+  * **Options**
+    * **-a, --authentication** _name_ - Authentication middleware. Options: service, basic, jwt.
+    * **-w, --with-overrides** - Overrides all parent methods. It works with --authentication option.
+    * **-h, --help** - Output usage information
 
 * **add:service** _name_ - Adds a new service
   * **as** - _(alias)_
