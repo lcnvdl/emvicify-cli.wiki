@@ -6,3 +6,4 @@ Welcome to the emvicify-cli wiki!
 * [Quick examples (README.md)](https://github.com/lcnvdl/emvicify-cli/blob/master/README.md)
 * [Examples projects (emvicify-samples)](https://github.com/lcnvdl/emvicify-samples)
 * [[Projects]]
+* [[Support us]]
