@@ -1,4 +1,4 @@
-# Official Projects
+## Official Projects
 ### Emvicify
 * [Emvicify CLI](https://github.com/lcnvdl/emvicify-cli)
 * [Emvicify Base](https://github.com/lcnvdl/emvicify-base)
@@ -10,5 +10,5 @@
 * [Mongoose](https://github.com/lcnvdl/emvicify-mongoose)
 * [OData](https://github.com/lcnvdl/emvicify-odata)
 
-# Third-party Projects
+## Third-party Projects
 ![Null](https://media.giphy.com/media/8756ivWrhKmmMkThAZ/giphy.gif)
